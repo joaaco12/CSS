@@ -1,0 +1,59 @@
+body {
+    background-color: #02C0FF;
+    color: #FFFFFF;
+    font-family: "Oswald", sans-serif;
+}
+
+#section1 {
+    background-color: #007799;
+    color: #FFFFFF;
+    padding: 4px;
+}
+
+#section2 {
+    background-color: #007799;
+    color: #FFFFFF;
+}
+
+.btn {
+    border: 2px solid #000000;
+    border-radius: 5px;
+    color: #FFFFFF;
+    font-weight: 700;
+    padding: 10px;
+}
+
+#btn-contacto {
+    background-color: #02C0FF;
+}
+
+#btn-portafolio {
+    background-color: #D6000B;
+}
+
+textarea,
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+    width: 97%;
+    background-color: aquamarine;
+    border: 2px solid blue;
+    border-radius: 5px;
+    padding: 4px;
+}
+
+header {
+    text-align: center;
+    border-bottom: 12px solid gold;
+}
+
+#linea-inferior {
+    border-top: dashed 2px gold;
+}
+
+main {
+    width: 450px;
+    padding: 15px;
+    margin: 0 auto;
+}

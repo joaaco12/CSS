@@ -1,0 +1,55 @@
+/*
+Es un comentario de CSS
+*/
+body {
+    background-color: #000078;
+}
+
+header {
+    background-color: #FFC500;
+}
+
+h1 {
+    color: #000078;
+    text-decoration: underline;
+    /* permite decorar el texto, en este caso, subrayado */
+    text-align: center;
+    font-size: 2.8em;
+    /* tamaño de la fuente */
+    font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+    font-style: oblique;
+    /* estilos de la fuente: italica, obliqua */
+    font-weight: 900;
+    /* grosor del contorno de la fuente 100 (minimo hasta e 900 (maximo) */
+}
+
+h2 {
+    color: #000078;
+    background-color: #FFC500;
+    font-size: 1.5em;
+    text-decoration: underline;
+    font-weight: 500;
+}
+
+span {
+    color: white;
+}
+
+main {
+    background-color: #0101BD;
+}
+
+#titulo_sec {
+    color: white;
+}
+
+p {
+    color:#000078;
+    background-color: #FFC500;
+}
+
+/* para seleccionar elementos de html que deban tener la mismas propiedades debemos usar clases. Las clases se identifican en CSS con un . (punto) */
+.parrafo {
+    color: #FFC500;
+    background-color: #000078;
+}

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>formulario css</title>
+    <link rel="stylesheet" href="paleta.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Oswald:wght@200..700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <div><img src="./img/dieguito.jpg" alt="eldiego" width="150px"></div>
+        <h1>Diego Armando Maradona</h1>
+        <p>De los mejores jugadores de la historia.</p>
+    </header>
+    <main>
+        <section id="section1">
+            <h2>Acerca de mi</h2>
+            <p>
+                Mi nombre fue Diego Armando Maradona. Fui un futbolista y entrenador argentino, considerado uno de los
+                mejores de todos los tiempos, famoso
+                por mi habilidad y técnica excepcional. Fui campeón del mundo con la selección argentina en 1986 y
+                dirigì el equipo en el Mundial de 2010. Mi carrera incluye pasos por clubes como Argentinos Juniors,
+                Boca Juniors, Barcelona, Napoli y Sevilla, además de dirigir varios equipos nacionales.
+            </p>
+            <p><span>Email: </span>dmaradona10@gmail.com</p>
+            <p><span>Ubicacion: </span>El cielo de los cracks</p>
+        </section>
+        <section id="section2">
+            <form action="">
+                <h2>Contacto con la hija de Diego</h2>
+                <p>Nombre completo</p>
+                <label for="nombre"></label>
+                <input type="text" id="nombre" name="nombre" placeholder="ingrese su nombre" required>
+                <p>Este campo es obligatorio</p>
+                <p>Correo electronico</p>
+                <label for="email"></label>
+                <input type="email" id="email" name="email" placeholder="correo@gmail.com" required>
+                <p>Por favor ingrese un email valido</p>
+                <p>Contraseña</p>
+                <label for="contraseña"></label>
+                <input type="password" id="contraseña" name="contraseña" required>
+                <p>La contraseña debe tener al menos 8 caracteres</p>
+                <p>Telefono</p>
+                <label for="telefono"></label>
+                <input type="tel" id="telefono" name="telefono" placeholder="opcional">
+                <p>Intereses (opcional)</p>
+                <textarea rows="20" placeholder="cuentanos tus intereses..."></textarea>
+                <div><label for="terminos"></label>
+                    <input type="checkbox" id="terminos" name="terminos" required>
+                    <p>Acepto los terminos y condiciones</p>
+                </div>
+                <p>Debes aceptar los terminos y condiciones para continuar</p>
+                <div id="linea-inferior">
+                    <button type="submit" id="btn-contacto" class="btn">Contactar</button>
+                    <button type="submit" id="btn-portafolio" class="btn">Portafolio</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>
