@@ -1,13 +1,17 @@
 body {
     background-color: #02C0FF;
+    /* background es para ponerle un color al fondo */
     color: #FFFFFF;
+    /* color es para darle color a la letra */
     font-family: "Oswald", sans-serif;
+    /* aca pongo una fuente para la letra */
 }
 
 #section1 {
     background-color: #007799;
     color: #FFFFFF;
     padding: 4px;
+    /* padding es para separarar el contenido del borde */
 }
 
 #section2 {
@@ -17,9 +21,12 @@ body {
 
 .btn {
     border: 2px solid #000000;
+    /* border es para crear un borde al contenido */
     border-radius: 5px;
+    /* border-radius es para redondear el borde del contenido, mientras mas alto sea el valor, mas redondo sera */
     color: #FFFFFF;
     font-weight: 700;
+    /* esto es para ajustar la altura de la fuente */
     padding: 10px;
 }
 
@@ -32,11 +39,14 @@ body {
 }
 
 textarea,
+/* la coma sirve para aplicar a varias etiquetas lo mismo */
 input[type="text"],
+/* el corchete es para aclarar el tipo del input, y asi aclarar a que inputs quiero usar */
 input[type="email"],
 input[type="password"],
 input[type="tel"] {
     width: 97%;
+    /* width es para ajustar el ancho */
     background-color: aquamarine;
     border: 2px solid blue;
     border-radius: 5px;
@@ -45,15 +55,26 @@ input[type="tel"] {
 
 header {
     text-align: center;
+    /* esto es para alinear el texto a alguna parte de la pantalla, en este caso al centro */
     border-bottom: 12px solid gold;
+    /* border-bottom se refiere al fondo del borde, osea a la parte de abajo */
 }
 
 #linea-inferior {
     border-top: dashed 2px gold;
+    /* border-top es la parte de arriba del borde */
 }
 
 main {
     width: 450px;
     padding: 15px;
     margin: 0 auto;
+    /* agrega un margen del borde hacia afuera del contenido */
+    box-shadow: 3px 1px 36px 5px #170075;
+    /* esto es para agregar una sombra al contenido */
+}
+
+.diegote {
+    border-radius: 50%;
+    box-shadow: 3px 1px 36px 5px #170075;
 }

@@ -5,24 +5,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>formulario css</title>
-    <link rel="stylesheet" href="paleta.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&family=Oswald:wght@200..700&display=swap"
-        rel="stylesheet">
+        rel="stylesheet"> <!-- esto es para la fuente de la letra de google -->
+    <link rel="stylesheet" href="paleta.css"> <!-- aqui vinculo el css con este archivo-->
 </head>
 
 <body>
-    <header>
-        <div><img src="./img/dieguito.jpg" alt="eldiego" width="150px"></div>
+    <header> <!-- en el header pongo la informacion principal del trabajo -->
+        <div><img src="./img/dieguito.jpg" alt="eldiego" width="200px" height="200px" class="diegote"></div>
+        <!-- pongo la imagen del diego y la pongo dentro de un div, luego dentro de la imagen agrego distintos atributos -->
         <h1>Diego Armando Maradona</h1>
+        <!-- en el h1 agrego el titulo del trabajo (en este caso es el nombre del diego) -->
         <p>De los mejores jugadores de la historia.</p>
+        <!-- en un parrafo agrego una descripcion breve bajo el titulo -->
     </header>
-    <main>
+    <main> <!-- en el main agrego la estructura principal del trabajo -->
         <section id="section1">
-            <h2>Acerca de mi</h2>
-            <p>
+            <!-- pongo una seccion para dividir las partes del trabajo, en esta parte pongo info importante de el -->
+            <h2>Acerca de mi</h2> <!-- h2 como un subtitulo -->
+            <p> <!-- en este parrafo pongo una biografia resumida de la gran y extensa carrera del diegote -->
                 Mi nombre fue Diego Armando Maradona. Fui un futbolista y entrenador argentino, considerado uno de los
                 mejores de todos los tiempos, famoso
                 por mi habilidad y técnica excepcional. Fui campeón del mundo con la selección argentina en 1986 y
@@ -30,14 +34,17 @@
                 Boca Juniors, Barcelona, Napoli y Sevilla, además de dirigir varios equipos nacionales.
             </p>
             <p><span>Email: </span>dmaradona10@gmail.com</p>
+            <!-- en este parrafo agrego el email de contacto con alguien del entorno del diego, uso span para resaltar el mail -->
             <p><span>Ubicacion: </span>El cielo de los cracks</p>
+            <!-- en este parrafo agrego la ubicacion del gran diego :`( -->
         </section>
-        <section id="section2">
-            <form action="">
-                <h2>Contacto con la hija de Diego</h2>
+        <section id="section2"> <!-- en esta seccion hago un formulario de contacto con la hija del diego -->
+            <form action=""> <!-- aqui abro el formulario -->
+                <h2>Contacto con la hija de Diego</h2> <!-- subtitulo -->
                 <p>Nombre completo</p>
-                <label for="nombre"></label>
+                <label for="nombre"></label> <!-- abro un label para vincular la etiqueta con el id "nombre" -->
                 <input type="text" id="nombre" name="nombre" placeholder="ingrese su nombre" required>
+                <!-- uso el input para ingresar un tipo de boton o interaccion para el usuario, en este caso es para ingresar su nombre -->
                 <p>Este campo es obligatorio</p>
                 <p>Correo electronico</p>
                 <label for="email"></label>
@@ -50,8 +57,10 @@
                 <p>Telefono</p>
                 <label for="telefono"></label>
                 <input type="tel" id="telefono" name="telefono" placeholder="opcional">
+                <!-- el atributo placeholder sirve para poner un texto sobre la interaccion, una vez q se complete el espacio, el placeholder desaparecera -->
                 <p>Intereses (opcional)</p>
                 <textarea rows="20" placeholder="cuentanos tus intereses..."></textarea>
+                <!-- uso textarea para que el usuario pueda ingresar los comentarios que quiera sobre el contacto -->
                 <div><label for="terminos"></label>
                     <input type="checkbox" id="terminos" name="terminos" required>
                     <p>Acepto los terminos y condiciones</p>
@@ -60,7 +69,7 @@
                 <div id="linea-inferior">
                     <button type="submit" id="btn-contacto" class="btn">Contactar</button>
                     <button type="submit" id="btn-portafolio" class="btn">Portafolio</button>
-                </div>
+                </div> <!-- dentro de este div guarde los 2 botones del final, para contactar y para portafolio -->
             </form>
         </section>
     </main>
