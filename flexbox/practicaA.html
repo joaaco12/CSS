@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>practica a de flexbox</title>
+    <style>
+        body {
+            background: #0018a3;
+            background: linear-gradient(90deg, rgba(0, 24, 163, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+        }
+
+        /* main */
+        .container {
+            display: flex;
+            justify-content: space-around;
+            /* alineacion horizontal de los item flex */
+            background-color: aliceblue;
+            gap: 20px;
+            padding: 10px;
+        }
+
+        .container section {
+            width: 350px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            /* gap separa los hermanos de un container flex (debe estar en display flex) */
+        }
+
+        .item-img {
+            width: 55px;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <section> <!-- item flex 1 -->
+            <!-- envio-->
+            <img src="./img/enviado.png" alt="logodeenvio" class="item-img">
+            <p>
+                Lorem, ipsum dolor sit amet consectetur adipisicing elit. Autem accusamus provident, esse cumque,
+                possimus voluptas ipsa repellendus nobis eveniet, corporis velit. Molestiae voluptas deserunt sapiente
+                nisi ratione assumenda eius recusandae!
+            </p>
+        </section>
+        <section> <!-- item flex 2 -->
+            <!-- pago -->
+            <img src="./img/tarjeta-de-credito.png" alt="tarjeta" class="item-img">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dolores, perferendis facilis. Saepe nihil eius
+                quasi necessitatibus voluptas unde, tenetur dolores, itaque illo neque veniam delectus nisi quas sint
+                voluptatibus consequuntur!
+            </p>
+        </section>
+        <section>
+            <!-- ubicacion -->
+            <img src="./img/mapa.png" alt="ubicacion" class="item-img"> <!-- item flex 3 -->
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Similique voluptas distinctio sunt architecto,
+                iste libero quasi, unde alias excepturi neque ut eveniet mollitia veritatis eum repellendus voluptate,
+                atque repellat reiciendis.
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>
